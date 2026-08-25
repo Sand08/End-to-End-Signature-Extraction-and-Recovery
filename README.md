@@ -1,8 +1,7 @@
 # End-to-End Signature Extraction and Recovery
 
 Implementation for the MSc thesis *End-to-End Signature Extraction and Recovery
-Using Detection, Segmentation, and Generative Models* (Sandeep Sharma, MSc Data
-Science and Analytics, SRH University Heidelberg, 2026).
+Using Detection, Segmentation, and Generative Models*
 
 ## Overview
 
