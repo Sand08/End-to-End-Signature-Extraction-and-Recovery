@@ -1,0 +1,13 @@
+torch
+torchvision
+ultralytics
+segmentation-models-pytorch
+opencv-python
+pillow
+numpy
+pandas
+matplotlib
+tqdm
+pyyaml
+kagglehub
+jupyterlab
